@@ -6,7 +6,7 @@
 const VI = document.documentElement.lang === "vi";
 const t = (en, vi) => VI ? vi : en;
 const ROOT = VI ? "../" : "";
-const TO = "vuthanh.cdt@gmail.com";
+const TO = "ctvu.haui@gmail.com";
 const DRAFT = "raslApplyDraft";
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 

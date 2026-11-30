@@ -24,8 +24,8 @@ SITE_URL='https://vuthanhcdt.github.io/'
 def page_url(name, lang='en'):
     path=('' if name=='index.html' else name)
     return SITE_URL+('vi/' if lang=='vi' else '')+path
-LAB_JSONLD='''<script type="application/ld+json">{"@context":"https://schema.org","@type":"ResearchOrganization","name":"RASL — Robotics and Autonomous Systems Lab","alternateName":"RASL","url":"https://vuthanhcdt.github.io/","logo":"https://vuthanhcdt.github.io/assets/rasl-logo.png","image":"https://vuthanhcdt.github.io/assets/og-image.png","email":"mailto:vuthanh.cdt@gmail.com","knowsAbout":["Human–robot interaction","Human-aware navigation","Agricultural robots","Legged locomotion","Robot learning","Vision–language–action models"],"founder":{"@type":"Person","name":"Cong-Thanh Vu","url":"https://vuthanhcdt.github.io/people.html","sameAs":["https://scholar.google.com/citations?user=7FEW5b8AAAAJ"]}}</script>'''
-PERSON_JSONLD='''<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Cong-Thanh Vu","honorificSuffix":"Ph.D.","url":"https://vuthanhcdt.github.io/people.html","image":"https://vuthanhcdt.github.io/assets/avatar-cutout.png","email":"mailto:vuthanh.cdt@gmail.com","alumniOf":[{"@type":"CollegeOrUniversity","name":"National Cheng Kung University"},{"@type":"CollegeOrUniversity","name":"Hanoi University of Industry"}],"sameAs":["https://scholar.google.com/citations?user=7FEW5b8AAAAJ"]}</script>'''
+LAB_JSONLD='''<script type="application/ld+json">{"@context":"https://schema.org","@type":"ResearchOrganization","name":"RASL — Robotics and Autonomous Systems Lab","alternateName":"RASL","url":"https://vuthanhcdt.github.io/","logo":"https://vuthanhcdt.github.io/assets/rasl-logo.png","image":"https://vuthanhcdt.github.io/assets/og-image.png","email":"mailto:ctvu.haui@gmail.com","knowsAbout":["Human–robot interaction","Human-aware navigation","Agricultural robots","Legged locomotion","Robot learning","Vision–language–action models"],"founder":{"@type":"Person","name":"Cong-Thanh Vu","url":"https://vuthanhcdt.github.io/people.html","sameAs":["https://scholar.google.com/citations?user=7FEW5b8AAAAJ"]}}</script>'''
+PERSON_JSONLD='''<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Cong-Thanh Vu","honorificSuffix":"Ph.D.","url":"https://vuthanhcdt.github.io/people.html","image":"https://vuthanhcdt.github.io/assets/avatar-cutout.png","email":"mailto:ctvu.haui@gmail.com","alumniOf":[{"@type":"CollegeOrUniversity","name":"National Cheng Kung University"},{"@type":"CollegeOrUniversity","name":"Hanoi University of Industry"}],"sameAs":["https://scholar.google.com/citations?user=7FEW5b8AAAAJ"]}</script>'''
 JSONLD={'index.html':LAB_JSONLD,'people.html':PERSON_JSONLD}
 # opening animation on every visit to the home page (assets/intro.js); decided before first paint so the page never flashes
 INTRO_HEAD='<script>try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("intro-on")}catch(e){}</script>'
@@ -281,7 +281,7 @@ for card_id,block in re.findall(r'<div class="dcard reveal" id="(\w+)">(.*?)</ul
     IDX.append(dict(type='People',title=txt(li[1]),text=txt(li[2])+(' · '+extra if extra else ''),meta=f'Cong-Thanh Vu · {txt(li[0])}',url=f'people.html#{card_id}'))
 IDX+= [dict(type='People',title='Cong-Thanh Vu, Ph.D.',text='Robotics and Autonomous Systems Lab (RASL). Human–robot interaction, human-aware navigation, agricultural robots, legged locomotion, robot learning.',meta='RASL',url='people.html#director'),
        dict(type='Page',title='CV — Cong-Thanh Vu',text='Auto-generated CV with education, experience, publications and awards. Download as PDF.',meta='CV',url='cv.html?m=vu'),
-       dict(type='Page',title='Contact',text='Email vuthanh.cdt@gmail.com · Google Scholar',meta='Get in touch',url='contact.html'),
+       dict(type='Page',title='Contact',text='Email ctvu.haui@gmail.com · Google Scholar',meta='Get in touch',url='contact.html'),
        dict(type='Page',title='Join RASL — apply',text='Application form for students: introduce yourself, your skills, languages and research interests.',meta='Open positions',url='index.html#apply'),
        dict(type='Page',title='Publications',text='All journal articles, conference papers and preprints with BibTeX.',meta='Page',url='publications.html'),
        dict(type='Page',title='News',text='Accepted papers, awards and milestones.',meta='Page',url='news.html')]
@@ -294,7 +294,7 @@ from i18n_vi import translate, translate_text, vi_name
 os.makedirs(os.path.join(OUT,'vi'),exist_ok=True)
 VI_FIX={'Curriculum Vitae — Cong-Thanh Vu':'CV — Cong-Thanh Vu',
         'Auto-generated CV with education, experience, publications and awards. Download as PDF.':'CV được tạo tự động gồm học vấn, kinh nghiệm, công bố khoa học và giải thưởng; có thể tải về dạng PDF.',
-        'Email vuthanh.cdt@gmail.com · Google Scholar':'Email vuthanh.cdt@gmail.com · Google Scholar',
+        'Email ctvu.haui@gmail.com · Google Scholar':'Email ctvu.haui@gmail.com · Google Scholar',
         'Get in touch':'Liên hệ','Open positions':'Tuyển sinh viên nghiên cứu','Page':'Trang',
         'All journal articles, conference papers and preprints with BibTeX.':'Toàn bộ bài báo tạp chí và hội nghị, kèm trích dẫn BibTeX.',
         'Accepted papers, awards and milestones.':'Bài báo mới được chấp nhận, giải thưởng và các cột mốc của lab.',

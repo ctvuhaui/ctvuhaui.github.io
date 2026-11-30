@@ -26,7 +26,7 @@ window.MEMBERS = [
     role: "RASL — Robotics and Autonomous Systems Lab",
     photo: "assets/avatar-cutout.png?v=1",
     contact: [
-      { label: "Email", text: "vuthanh.cdt@gmail.com", url: "mailto:vuthanh.cdt@gmail.com" },
+      { label: "Email", text: "ctvu.haui@gmail.com", url: "mailto:ctvu.haui@gmail.com" },
       { label: "Google Scholar", text: "Cong-Thanh Vu", url: "https://scholar.google.com/citations?user=7FEW5b8AAAAJ" }
     ],
     summary: "Cong-Thanh Vu received the B.S. and M.S. degrees in mechatronics engineering from Hanoi University of Industry (HaUI), Hanoi, Vietnam, in 2019 and 2021, respectively, and the Ph.D. degree in mechanical engineering from National Cheng Kung University (NCKU), Tainan, Taiwan, in 2026. His research interests include human–robot interaction, human-aware and social navigation in crowded environments, agricultural robots, legged locomotion, and robot learning, with a focus on robots that understand, assist, and work alongside people in real-world environments. Dr. Vu was a recipient of the Excellent Doctoral Student Award from NCKU in 2026. He serves as a reviewer for IEEE/ASME Transactions on Mechatronics, IEEE Transactions on Systems, Man, and Cybernetics: Systems, and major robotics conferences, including ICRA and IROS.",
